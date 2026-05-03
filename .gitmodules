@@ -1,0 +1,9 @@
+[submodule "quantum-compiler-benchmark-circuits"]
+	path = quantum-compiler-benchmark-circuits
+	url = https://github.com/qqq-wisc/quantum-compiler-benchmark-circuits
+[submodule "catalyst"]
+	path = catalyst
+	url = https://github.com/VedantParanjape/catalyst.git
+[submodule "QASMBench"]
+	path = QASMBench
+	url = https://github.com/VedantParanjape/QASMBench.git
